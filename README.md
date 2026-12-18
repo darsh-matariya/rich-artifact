@@ -16,13 +16,13 @@ The skill makes no `.md` file, does not deploy, and makes no public URL.
 ### Option 1: one command
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/darsh-matariya/rich-artifact/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/darsh-devx/rich-artifact/main/install.sh | bash
 ```
 
 ### Option 2: clone the repo
 
 ```bash
-git clone https://github.com/darsh-matariya/rich-artifact.git
+git clone https://github.com/darsh-devx/rich-artifact.git
 cd rich-artifact
 ./install.sh
 ```

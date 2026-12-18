@@ -9,7 +9,7 @@
 set -euo pipefail
 
 NAME="rich-artifact"
-REPO="darsh-matariya/rich-artifact"
+REPO="darsh-devx/rich-artifact"
 BRANCH="main"
 TARGETS=("$HOME/.gemini/config/skills")
 MODE="install"

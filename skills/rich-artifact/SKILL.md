@@ -1,6 +1,8 @@
 ---
 name: rich-artifact
 description: Makes every artifact one designed, interactive, single-file HTML page (custom fonts, a real color theme, light and dark mode, JavaScript interaction, diagrams) saved locally. Never a Markdown file. Use this skill whenever you write or update any artifact or document - implementation plans, walkthroughs, task summaries, explainers, "explain how X works" answers, repo or architecture overviews, audits, reviews, reports, comparisons, decisions and runbooks.
+user-invocable: true
+argument-hint: "subject of the artifact"
 ---
 
 # Rich Artifact

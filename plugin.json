@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "rich-artifact",
+  "displayName": "Rich Artifact",
+  "version": "1.1.0",
+  "description": "Makes each artifact one designed, interactive, single-file HTML page: a color theme and fonts from the subject, an SVG figure, light and dark mode.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Darsh Matariya",
+    "url": "https://github.com/darsh-matariya"
+  },
+  "homepage": "https://github.com/darsh-devx/rich-artifact",
+  "repository": "https://github.com/darsh-devx/rich-artifact",
+  "license": "MIT",
+  "keywords": [
+    "artifacts",
+    "html",
+    "design",
+    "interactive",
+    "svg",
+    "explainer"
+  ],
+  "suggestedPrompts": [
+    "Make an artifact: how an espresso shot works, from grind size to extraction time to taste",
+    "Make an artifact: a 7-day Japan itinerary for Tokyo, Hakone, Kyoto, Nara and Osaka",
+    "Make an artifact: an overview of the architecture of this repo"
+  ]
+}

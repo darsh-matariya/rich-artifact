@@ -14,13 +14,13 @@ The skill makes no `.md` file. It does not deploy the page and it makes no publi
 ## Install
 
 ```bash
-agy plugin install https://github.com/darsh-devx/rich-artifact
+agy plugin install https://github.com/darsh-matariya/rich-artifact
 ```
 
 **Manual install (no CLI):**
 
 ```bash
-git clone https://github.com/darsh-devx/rich-artifact ~/.gemini/config/plugins/rich-artifact
+git clone https://github.com/darsh-matariya/rich-artifact ~/.gemini/config/plugins/rich-artifact
 ```
 
 The plugin then shows in Antigravity (**Plugins > Installed**).
